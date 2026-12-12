@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://uber-eats.pages.dev/sitemap.xml
