@@ -327,6 +327,16 @@
       .entry-card .go{color:var(--green);font-weight:700;margin-top:12px;display:inline-block}
       .footer-nav{display:flex;flex-wrap:wrap;gap:6px 18px;margin:14px 0}
       .footer-nav a{color:var(--ink-2);text-decoration:none;font-weight:500;min-height:44px;display:inline-flex;align-items:center}
+/* Phase 2: nav dropdown / mobile group */
+.nav-drop{position:relative}
+.nav-drop summary{list-style:none;cursor:pointer;font-size:.92rem;font-weight:500;color:var(--ink-2);padding:10px 12px;min-height:44px;display:inline-flex;align-items:center;white-space:nowrap;border-radius:10px}
+.nav-drop summary::-webkit-details-marker{display:none}
+.nav-drop summary::after{content:"▾";margin-left:4px;font-size:.8em}
+.nav-drop summary:hover{background:var(--bg-soft);color:var(--ink)}
+.nav-drop .drop-menu{position:absolute;top:calc(100% + 6px);left:0;background:var(--surface);border:1px solid var(--line);border-radius:14px;box-shadow:var(--shadow);padding:8px;min-width:232px;z-index:45}
+.nav-drop .drop-menu a{display:flex;width:100%}
+.menu-label{display:block;padding:10px 12px 2px;font-size:.82rem;font-weight:700;color:var(--muted)}
+
     </style>
   </head>
   <body>
@@ -336,7 +346,7 @@
         <nav class="site-nav" aria-label="網站導覽">
           <a href="/" aria-current="page">首頁</a>
           <a href="/apply/">申請流程</a>
-          <a href="/about-shijie/">關於士滐</a>
+          <details class="nav-drop"><summary>申辦資訊</summary><div class="drop-menu"><a href="/uber-eats-fees/">合作費用與方案</a><a href="/uber-eats-application-documents/">申辦資料清單</a><a href="/uber-eats-no-registration/">無登記・攤販・餐車</a></div></details><a href="/about-shijie/">關於士滐</a>
           <a href="/privacy/">隱私權政策</a>
           <a class="nav-cta" href="https://line.me/ti/p/~jason0902036671" target="_blank" rel="noopener">加 LINE 諮詢</a>
         </nav>
@@ -344,7 +354,7 @@
           <nav class="menu" aria-label="手機版網站導覽">
             <a href="/">首頁</a>
             <a href="/apply/">申請流程</a>
-            <a href="/about-shijie/">關於士滐</a>
+            <span class="menu-label">申辦資訊</span><a href="/uber-eats-fees/">合作費用與方案</a><a href="/uber-eats-application-documents/">申辦資料清單</a><a href="/uber-eats-no-registration/">無登記・攤販・餐車</a><a href="/about-shijie/">關於士滐</a>
             <a href="/privacy/">隱私權政策</a>
             <a class="nav-cta" href="https://line.me/ti/p/~jason0902036671" target="_blank" rel="noopener">加 LINE 諮詢</a>
           </nav>
@@ -589,7 +599,7 @@
         <div class="wrap">
           <div class="sec-head">
             <div class="sec-label">先了解，再決定</div>
-            <h2>申請前，先看這兩頁</h2>
+            <h2>申請前，先把這幾頁看清楚</h2>
             <p>把流程和顧問先認識清楚，諮詢時就能直接切入你的店況。</p>
           </div>
           <div class="entry-grid">
@@ -602,6 +612,21 @@
               <h3>關於士滐</h3>
               <p>認識陪你申辦的顧問：服務方式、可以協助的事項，以及第一次聯繫先傳什麼。</p>
               <span class="go">認識士滐 →</span>
+            </a>
+            <a class="entry-card" href="/uber-eats-fees/">
+              <h3>合作費用與方案</h3>
+              <p>五項福利逐項說明，以及簽署協議前要核對的清單，先看懂再決定。</p>
+              <span class="go">看費用方案 →</span>
+            </a>
+            <a class="entry-card" href="/uber-eats-application-documents/">
+              <h3>申辦資料清單</h3>
+              <p>初次諮詢和正式申辦分別要準備什麼，菜單怎麼整理，一次看清楚。</p>
+              <span class="go">看資料清單 →</span>
+            </a>
+            <a class="entry-card" href="/uber-eats-no-registration/">
+              <h3>無登記・攤販・餐車</h3>
+              <p>還沒有營業登記，或是夜市攤販、行動餐車、雲端廚房，先了解盤點方式。</p>
+              <span class="go">了解特殊店型 →</span>
             </a>
           </div>
         </div>
@@ -651,9 +676,7 @@
     <footer>
       <div class="wrap">
         <p><strong>Uber Eats 店家申辦諮詢</strong>｜商家顧問：士滐｜服務範圍：全台</p>
-        <nav class="footer-nav" aria-label="頁尾導覽">
-          <a href="/">首頁</a><a href="/apply/">申請流程</a><a href="/about-shijie/">關於士滐</a><a href="/privacy/">隱私權政策</a><a href="https://line.me/ti/p/~jason0902036671" target="_blank" rel="noopener">LINE 諮詢</a>
-        </nav>
+        <nav class="footer-nav" aria-label="頁尾導覽"><a href="/">首頁</a><a href="/apply/">申請流程</a><a href="/uber-eats-fees/">合作費用與方案</a><a href="/uber-eats-application-documents/">申辦資料清單</a><a href="/uber-eats-no-registration/">無登記・攤販・餐車</a><a href="/about-shijie/">關於士滐</a><a href="/privacy/">隱私權政策</a><a href="https://line.me/ti/p/~jason0902036671" target="_blank" rel="noopener">LINE 諮詢</a></nav>
         <p>本站為個人顧問服務頁面，並非 Uber Eats 官方網站。頁面所列合作福利、費率與條件僅供諮詢參考，實際內容以正式協議及平台審核為準。</p>
       </div>
     </footer>
