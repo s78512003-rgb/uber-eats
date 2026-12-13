@@ -72,3 +72,8 @@ footer p{color:var(--muted);font-size:.88rem;margin:0 0 6px;max-width:820px}
 .nav-drop .drop-menu{position:absolute;top:calc(100% + 6px);left:0;background:var(--surface);border:1px solid var(--line);border-radius:14px;box-shadow:var(--shadow);padding:8px;min-width:232px;z-index:45}
 .nav-drop .drop-menu a{display:flex;width:100%}
 .menu-label{display:block;padding:10px 12px 2px;font-size:.82rem;font-weight:700;color:var(--muted)}
+
+/* Non-official disclaimer banner */
+.disclaimer-banner{background:#083b26;color:#fff;text-align:center;padding:10px 16px;font-size:.92rem;font-weight:500;line-height:1.6}
+.disclaimer-banner strong{color:#ffd166;font-weight:900}
+@media(prefers-color-scheme:dark){.disclaimer-banner{background:#0d5c39}}
